@@ -56,6 +56,6 @@ def division(num1, num2):
 
 division(40, 60)
 division(60, 70)
-
+division()
 ########################################################################
 # Additional exercises:
