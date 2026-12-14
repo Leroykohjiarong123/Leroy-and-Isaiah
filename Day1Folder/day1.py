@@ -17,11 +17,11 @@
 # print("If we had $2000, we would donate it to charity")
 ########################################################################
 # Task 3:
-animal1 = "Giraffe"
-animal2 = "Monkey"
-animal3 = "Cat"
+# animal1 = "Giraffe"
+# animal2 = "Monkey"
+# animal3 = "Cat"
 
-print(animal1,animal2,animal3)
+# print(animal1,animal2,animal3)
 
 ########################################################################
 # Task 4:
