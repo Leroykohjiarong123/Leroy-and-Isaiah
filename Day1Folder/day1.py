@@ -13,7 +13,7 @@
 # Task 2:
 print("Our names are Leroy and Isaiah")
 print("We are 13 years old")
-print("")
+print("We attend school in St. ")
 ########################################################################
 # Task 3:
 
