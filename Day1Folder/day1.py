@@ -1,7 +1,7 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-print("hello world!")
-print("Our names are Leroy and Isaiah")
+#print("hello world!")
+#print("Our names are Leroy and Isaiah")
 print("We are 13 years old")
 print("We love coding")
 ########################################################################
