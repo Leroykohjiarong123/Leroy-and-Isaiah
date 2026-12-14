@@ -11,10 +11,10 @@
 
 ########################################################################
 # Task 2:
-print("Our names are Leroy and Isaiah")
-print("We are 13 years old")
-print("We attend school in St. Joseph's Institution")
-print("If we had $2000, we would donate it to charity")
+# print("Our names are Leroy and Isaiah")
+# print("We are 13 years old")
+# print("We attend school in St. Joseph's Institution")
+# print("If we had $2000, we would donate it to charity")
 ########################################################################
 # Task 3:
 
