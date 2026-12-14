@@ -21,9 +21,8 @@ animal1 = "Giraffe"
 animal2 = "Monkey"
 animal3 = "Cat"
 
-print(animal1)
-print(animal2)
-print(animal3)
+print(animal1,animal2)
+
 ########################################################################
 # Task 4:
 
