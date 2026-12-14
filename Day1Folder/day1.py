@@ -22,7 +22,8 @@ animal2 = "Monkey"
 animal3 = "Cat"
 
 print("animal1")
-print
+print("animal2")
+print("")
 ########################################################################
 # Task 4:
 
