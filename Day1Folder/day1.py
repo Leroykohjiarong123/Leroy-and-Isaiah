@@ -37,6 +37,8 @@
 names = "Leroy and Isaiah"
 food = "Hokkien Mee"
 
+print(names)
+
 ########################################################################
 # Task 6:
 
