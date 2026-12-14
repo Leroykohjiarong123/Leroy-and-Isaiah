@@ -55,7 +55,7 @@ def division(num1, num2):
     print(num1 / num2)
 
 division(40, 60)
-
+division(60, 70)
 
 ########################################################################
 # Additional exercises:
