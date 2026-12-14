@@ -54,7 +54,7 @@ self_intro()
 def division(num1, num2):
     print(num1 / num2)
 
-division
+division(40, 60)
 
 
 ########################################################################
