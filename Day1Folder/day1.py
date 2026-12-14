@@ -2,7 +2,7 @@
 # COMMENT out the previous task before going on to the next task
 print("hello world!")
 print("Our names are Leroy and Isaiah")
-print("")
+print("We are 13 years old")
 ########################################################################
 # Task 1:
 
