@@ -1,9 +1,6 @@
 # AT THE END OF LESSON, COPY YOUR CODE FROM MINECRAFT HERE.
 # THIS IS SO THAT YOU HAVE A RECORD OF YOUR CODE FROM MINECRAFT CODE BUILDER
 ################# Function Section #############################
-
-
-################## On Chat Commands Section #####################
 # Function to teleport agent to me
 def Teleport():
     agent.teleport_to_player()
@@ -69,3 +66,6 @@ def ObstacleCourse():
     agent.move(DOWN, 1)
 
 player.on_chat("oc", ObstacleCourse)    
+
+################## On Chat Commands Section #####################
+# Function to teleport agent to me
