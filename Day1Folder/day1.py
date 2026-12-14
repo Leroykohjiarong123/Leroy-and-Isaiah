@@ -38,7 +38,7 @@ names = "Leroy and Isaiah"
 food = "Hokkien Mee"
 
 print("Our names are  " + names)
-print()     
+print("")     
 
 ########################################################################
 # Task 6:
