@@ -48,7 +48,7 @@
 #     print("We attend school in St. Joseph's Institution")
 #     print("If we had $2000, we would donate it to charity")
 
-self_intro()
+#self_intro()
 ########################################################################
 # Task 7:
 def division(num1, num2):
