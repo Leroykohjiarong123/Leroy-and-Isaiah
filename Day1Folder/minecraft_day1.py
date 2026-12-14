@@ -68,4 +68,3 @@ def ObstacleCourse():
 player.on_chat("oc", ObstacleCourse)    
 
 ################## On Chat Commands Section ####################
-# # Function to teleport agent to me
