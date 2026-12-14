@@ -37,7 +37,7 @@
 names = "Leroy and Isaiah"
 food = "Hokkien Mee"
 
-print("Our names are  " names + " " + food)
+print("Our names are  " + names + " " + food)
 
 ########################################################################
 # Task 6:
