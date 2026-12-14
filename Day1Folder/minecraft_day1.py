@@ -68,3 +68,4 @@ def ObstacleCourse():
 player.on_chat("oc", ObstacleCourse)    
 
 ################## On Chat Commands Section ####################
+# tr 
