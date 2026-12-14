@@ -3,6 +3,7 @@
 print("hello world!")
 print("Our names are Leroy and Isaiah")
 print("We are 13 years old")
+print("")
 ########################################################################
 # Task 1:
 
