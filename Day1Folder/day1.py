@@ -23,7 +23,7 @@ animal3 = "Cat"
 
 print(animal1)
 print(animal2)
-print("animal3")
+print(animal3)
 ########################################################################
 # Task 4:
 
