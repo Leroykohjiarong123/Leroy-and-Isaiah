@@ -55,6 +55,6 @@ print(floor)
 for i in range(1, floor + 1, 1):
     print("floor " + str(i))
 
-print("")
+print("Reached top floor!")
 ########################################################################
 # Additional exercises:
