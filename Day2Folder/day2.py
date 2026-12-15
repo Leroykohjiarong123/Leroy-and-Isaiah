@@ -50,6 +50,6 @@ print("hello from day2")
 # Task 6:
 floor = input("Enter top floor: ")
 
-
+print(fl)
 ########################################################################
 # Additional exercises:
