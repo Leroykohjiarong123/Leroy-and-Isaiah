@@ -15,7 +15,7 @@ names = "Leroy and Isaiah"
 for letter in names:
     print(letter)
 
-
+print("")
 
 
 ########################################################################
