@@ -48,13 +48,13 @@
 
 ########################################################################
 # Task 6:
-floor = input("Enter top floor: ")
-floor = int(floor)
-print(floor)
+# floor = input("Enter top floor: ")
+# floor = int(floor)
+# print(floor)
 
-for i in range(1, floor + 1, 1):
-    print("floor " + str(i))
+# for i in range(1, floor + 1, 1):
+#     print("floor " + str(i))
 
-print("Reached top floor!")
+# print("Reached top floor!")
 ########################################################################
 # Additional exercises:
