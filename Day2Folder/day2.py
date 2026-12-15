@@ -13,8 +13,10 @@ print("hello from day2")
 names = "Leroy and Isaiah"
 
 for letter in names:
+    if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u":
+        
     print("Give me a " + letter + "!")
-    
+
 
 
 print()
