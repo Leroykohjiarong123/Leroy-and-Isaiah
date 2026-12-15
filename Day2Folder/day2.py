@@ -12,6 +12,8 @@ print("hello from day2")
 # Task 2:
 names = "Leroy and Isaiah"
 
+for letter in names:
+    print(letter)
 
 
 ########################################################################
