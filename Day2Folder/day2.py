@@ -51,5 +51,6 @@ print("hello from day2")
 floor = input("Enter top floor: ")
 
 print(floor)
+
 ########################################################################
 # Additional exercises:
