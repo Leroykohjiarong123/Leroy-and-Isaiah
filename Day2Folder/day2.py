@@ -52,7 +52,7 @@ floor = input("Enter top floor: ")
 floor = int(floor)
 print(floor)
 
-for i in range(1, floor, 1):
+for i in range(1, floor + 1, 1):
     print("floor " + str(i))
 ########################################################################
 # Additional exercises:
