@@ -23,9 +23,9 @@ print("hello from day2")
 
 
 print()
-print("Who's the best??!?")
-print()
-print(names + "!")
+# print("Who's the best??!?")
+# print()
+# print(names + "!")
 
 ########################################################################
 # Task 3:
