@@ -7,7 +7,7 @@ print("hello from day2")
 for i in range(100):
     print("What's up")
 
-
+print("hello from day2")
 ########################################################################
 # Task 2:
 
