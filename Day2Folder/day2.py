@@ -13,7 +13,7 @@ print("hello from day2")
 names = "Leroy and Isaiah"
 
 for letter in names:
-    print("Give me a " +
+    print("Give me a " + letter + "!")
 
 
 
