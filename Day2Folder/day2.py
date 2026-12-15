@@ -10,15 +10,15 @@ print("hello from day2")
 # print("hello from day2")
 ########################################################################
 # Task 2:
-names = "Leroy and Isaiah"
+# names = "Leroy and Isaiah"
 
-for letter in names:
-    if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u":
-        print("Give me an " + letter + "!")
-    elif letter == " ":
-        print()
-    else:
-        print("Give me a " + letter + "!")
+# for letter in names:
+#     if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u":
+#         print("Give me an " + letter + "!")
+#     elif letter == " ":
+#         print()
+#     else:
+#         print("Give me a " + letter + "!")
 
 
 
