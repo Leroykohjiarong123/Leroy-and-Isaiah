@@ -4,10 +4,10 @@ print("hello from day2")
 
 ########################################################################
 # Task 1:
-for i in range(100):
-    print("What's up")
+# for i in range(100):
+#     print("What's up")
 
-print("hello from day2")
+# print("hello from day2")
 ########################################################################
 # Task 2:
 names = "Leroy and Isaiah"
