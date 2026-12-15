@@ -22,7 +22,7 @@ print("hello from day2")
 
 
 
-print()
+# print()
 # print("Who's the best??!?")
 # print()
 # print(names + "!")
