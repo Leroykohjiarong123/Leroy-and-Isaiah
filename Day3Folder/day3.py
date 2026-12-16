@@ -23,9 +23,8 @@
 ########################################################################
 # Task 3:
 num1 = input("Input your number: ")
-num2 = input("INput your number: ")
-
-print(str(num1) "+" str(num2) "=" num1 + num2)
+num2 = input("Input your number: ")
+total = int(num1)
 
 
 ########################################################################
