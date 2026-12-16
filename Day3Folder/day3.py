@@ -13,7 +13,7 @@
 
 ########################################################################
 # Task 2:
-name = input("What is your name? ")
+name = input("Enter your name. ")
 num_pens = input("How many pens are you buying? ")
 
 
