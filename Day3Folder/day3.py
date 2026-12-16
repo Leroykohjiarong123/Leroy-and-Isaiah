@@ -53,5 +53,6 @@ print(name + " bought " + str(num_pens) + " pens.")
 ########################################################################
 # Additional exercises:
 
+
 for i in range(5):
-    print("")
+    print(i)
