@@ -4,8 +4,8 @@
 
 ########################################################################
 # Task 1:
-title = input("Students")
-name = input("Leroy and Isaiah")
+title = input("What is your name?")
+name = input("")
 command = input("hardworking")
 
 print(title + " " + name + "are" + command + "!")
