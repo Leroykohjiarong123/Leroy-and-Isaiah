@@ -6,8 +6,7 @@
 # Task 1:
 title = input("What is your title? ")
 name = input("What is your name?")
-command = input("hardworking")
-
+command = input("What is your command? ")
 print(title + " " + name + "are" + command + "!")
 
 
