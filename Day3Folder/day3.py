@@ -22,7 +22,10 @@
 
 ########################################################################
 # Task 3:
-num1 = input("Input your number: )
+num1 = input("Input your number: ")
+num2 = input("INput your number: ")
+
+print(str(num1) "+" str(num2) "=" num1 + num2)
 
 
 ########################################################################
