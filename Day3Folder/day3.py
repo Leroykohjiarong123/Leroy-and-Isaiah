@@ -8,7 +8,7 @@ title = input("Students")
 name = input("Leroy and Isaiah")
 command = input("hardworking")
 
-print(title + " " + name + " are " + command + "!")
+print(title + " " + name + "are" + command + "!")
 
 
 ########################################################################
