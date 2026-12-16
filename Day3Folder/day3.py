@@ -26,7 +26,7 @@ num1 = input("Input your number: ")
 num2 = input("Input your number: ")
 total = int(num1) + int(num2)
 
-print()
+print(num1) + (num2) = total
 
 
 ########################################################################
