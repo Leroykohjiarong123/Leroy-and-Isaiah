@@ -6,7 +6,7 @@ print("hello from day3")
 # Task 1:
 title = input("Students")
 name = input("Leroy and Isaiah")
-command = input("")
+command = input("hardworking")
 
 
 ########################################################################
